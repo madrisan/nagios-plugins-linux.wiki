@@ -13,17 +13,20 @@ The *Nagios Plugins for Linux* are intended to be run by *NRPE*, the Nagios Remo
     [/etc/nrpe.d/check_clock]
     command[check_clock]=/usr/lib/nagios/plugins/check_clock --refclock $ARG1$ -w 60 -c 120
 
-where `$ARG1$` is the number of secondss since the "Epoch"
-`(1970-01-01 00:00:00 UTC) -- $(date '+%s')` provided by the Nagios poller.
+where `$ARG1$` is the number of seconds since the "*Epoch*"
+
+    (1970-01-01 00:00:00 UTC) -- $(date '+%s')
+
+provided by the Nagios poller.
 
 ##### Usage note
 
 This check is intended for alerting when the number of seconds elapsed between the Nagios poller and the monitored server exceeds a given threshold (60 seconds for the warning state, and 120 seconds for a critical notification, in the example above).
 The clock of the Nagios server needs, of course, to be synchronized to an NTP server.
 
-This plugin returns the number of seconds elapsed between
-the host local time and Nagios time.
-Copyright (C) 2014 Davide Madrisan <davide.madrisan@gmail.com>
+    This plugin returns the number of seconds elapsed between
+    the host local time and Nagios time.
+    Copyright (C) 2014 Davide Madrisan <davide.madrisan@gmail.com>
 
     Usage:
       check_clock [-w COUNTER] [-c COUNTER] --refclock TIME
