@@ -90,4 +90,5 @@ The implementation followed by nagios-plugins-linux is compatible with uptime an
 ##### Performance data
 `uptime` (in minutes)
 
-[check_clock]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-LNX_CLOCK
+[check_clock]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_clock
+[check_cpu]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_cpu
