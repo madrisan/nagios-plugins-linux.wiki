@@ -1,4 +1,4 @@
-**LNX_CLOCK** - returns the number of seconds elapsed between local time and Nagios time
+**check_clock** - returns the number of seconds elapsed between local time and Nagios time
 
     [/etc/nrpe.d/check_clock]
     command[check_clock]=/usr/lib/nagios/plugins/check_clock --refclock $ARG1$ -w 60 -c 120
