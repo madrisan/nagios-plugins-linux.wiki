@@ -1,6 +1,6 @@
 **check_uptime** - check how long the system has been running
 
-    [ /etc/nrpe.d/check_uptime ]
+    [/etc/nrpe.d/check_uptime]
     command[check_uptime]=/usr/lib/nagios/plugins/check_uptime
     command[check_uptime_notify]=/usr/lib/nagios/plugins/check_uptime --critical 30:
 
