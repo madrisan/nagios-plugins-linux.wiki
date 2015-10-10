@@ -8,8 +8,8 @@ The *Nagios Plugins for Linux* are intended to be run by *NRPE*, the Nagios Remo
 
 ### Available Nagios Plugins
 
-| Plugin              | Description   | 
-| ------------------- |:------------- |
+| Plugin Name         | Detailed Informations   | 
+|:------------------- |:----------------------- |
 | [check_clock]       | Returns the number of seconds elapsed between local time and Nagios time | 
 | [check_cpu]         | Checks the CPU (user mode) utilization     | 
 | [check_cpufreq]     | Displays the CPU frequency characteristics |
