@@ -8,6 +8,10 @@
 
 The *Nagios Plugins for Linux* are intended to be run by *NRPE*, the Nagios Remote Plugin Executor, that "allows you to remotely execute Nagios plugins on other Linux/Unix machines. This allows you to monitor remote machine metrics (disk usage, CPU load, etc.)."
 
+These plugins have been reported to also work with 
+[Icinga](https://www.icinga.org/) and
+[Icinga2](https://www.icinga.org/icinga/icinga-2/).
+
 ### Available Nagios Plugins
 
 | Plugin Name         | Detailed Informations   | 
