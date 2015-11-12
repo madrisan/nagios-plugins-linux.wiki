@@ -2,6 +2,8 @@
 
 ### A suite of Nagios plugins for monitoring Linux servers and appliances
 
+![project logo](![alt tag](https://madrisan.files.wordpress.com/2015/11/nagios-plugins-linux-logo-256.png))
+
 [Nagios](http://www.nagios.org) is an open source computer system monitoring, network monitoring and infrastructure monitoring software application. *Nagios*, originally created under the name *NetSaint*, was written and is currently maintained by Ethan Galstad along with a group of developers who are actively maintaining both the official and unofficial plugins.
 
 The *Nagios Plugins for Linux* are intended to be run by *NRPE*, the Nagios Remote Plugin Executor, that "allows you to remotely execute Nagios plugins on other Linux/Unix machines. This allows you to monitor remote machine metrics (disk usage, CPU load, etc.)."
