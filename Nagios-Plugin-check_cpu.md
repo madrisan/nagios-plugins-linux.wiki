@@ -41,6 +41,8 @@
 `cpu_iowait`
 `cpu_steal`
 
+***
+
 This plugin can also display some CPU informations (`check_cpu --cpuinfo`)
 
     -= CPU Characteristics =-
