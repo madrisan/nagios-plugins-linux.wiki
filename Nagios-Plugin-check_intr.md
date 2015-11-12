@@ -14,5 +14,7 @@
 
 ##### Usage note
 The variable _intr_ report the total number of interrupts, for each of the possible system interrupts, including unnumbered architecture specific ones.
+
 The performance data _intr_cpuN_ report the number of interrupts per cpu per IO device.
+
 Since Linux 2.6.24, for the _i386_ and _x86_64_ architectures at least, this also includes interrupts internal to the system (that is, not associated with a device as such.)
