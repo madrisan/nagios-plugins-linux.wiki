@@ -49,7 +49,7 @@
 - `mem_buffers`: _Amount of physical RAM used for file buffers_
 - `mem_cached`: _In-memory cache for files read from the disk (the page cache)_
 - `mem_available`: _kernel >= 2.6.27: memory available for starting new applications, without swapping_
-- `mem_available`: _kernel < 2.6.27: same as _mem_free_
+- `mem_available`: _kernel < 2.6.27: same as mem_free
 - `mem_active`: _Memory that has been used more recently_
 - `mem_anonpages`: _Non-file backed pages mapped into user-space page tables_
 - `mem_committed`: _The amount of memory presently allocated on the system_
