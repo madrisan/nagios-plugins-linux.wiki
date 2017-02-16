@@ -3,13 +3,6 @@
     [/etc/nrpe.d/check_multipath]
     command[check_multipath]=/usr/bin/sudo /usr/lib/nagios/plugins/check_multipath
 
-##### Example of output
-    > sudo /usr/lib/nagios/plugins/check_multipath
-    multipath OK
-
-    > sudo /usr/lib/nagios/plugins/check_multipath
-    multipath CRITICAL: found 2 faulty path(s)
-
 ##### Usage note
 
     This plugin checks the multipath topology status.
@@ -22,6 +15,13 @@
       -V, --version   output version information and exit
     Examples:
       check_multipath
+
+##### Example of output
+    > sudo /usr/lib/nagios/plugins/check_multipath
+    multipath OK
+
+    > sudo /usr/lib/nagios/plugins/check_multipath
+    multipath CRITICAL: found 2 faulty path(s)
 
 ##### Performance data
 _none_
