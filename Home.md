@@ -20,6 +20,7 @@ These plugins have been reported to also work with
 | [check_cpu]         | Checks the CPU (user mode) utilization     | 
 | [check_cpufreq]     | Displays the CPU frequency characteristics |
 | [check_cswch]       | Checks the total number of context switches across all CPUs |
+| [check_docker]      | Checks the number of running docker containers |
 | [check_fc]          | Monitors the status of the fiber status ports |
 | [check_ifmountfs]   | Checks whether the given filesystems are mounted |
 | [check_intr]        | Monitors the total number of system interrupts |
