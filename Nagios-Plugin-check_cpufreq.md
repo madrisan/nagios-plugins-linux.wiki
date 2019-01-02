@@ -6,7 +6,7 @@
 ##### Usage note
 
     This plugin checks the CPU (user mode) utilization
-    Copyright (C) 2014 Davide Madrisan <davide.madrisan@gmail.com>
+    Copyright (C) 2014,2015,2019 Davide Madrisan <davide.madrisan@gmail.com>
     
     Usage:
       check_cpufreq [-m] [-w PERC] [-c PERC]
