@@ -1,12 +1,12 @@
 **check_temperature** - monitors the hardware's temperature
 
     [/etc/nrpe.d/check_temperature]
-    command[check_temp_zone0]=/usr/lib/nagios/plugins/check_temperature -t thermal_zone0 -w 80 -c 90
+    command[check_temp_zone0]=/usr/lib/nagios/plugins/check_temperature -t 0 -w 80 -c 90
 
 ##### Usage note
 
     This plugin monitors the hardware's temperature.
-    Copyright (C) 2014 Davide Madrisan <davide.madrisan@gmail.com>
+    Copyright (C) 2014,2019 Davide Madrisan <davide.madrisan@gmail.com>
     Usage:
       check_temperature [-f|-k] [-t <thermal_zone_num>] [-w COUNTER] [-c COUNTER]
     Options:
