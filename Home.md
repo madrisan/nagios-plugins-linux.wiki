@@ -20,7 +20,7 @@ These plugins have been reported to also work with
 | [check_cpu]         | Checks the CPU (user mode) utilization     | 
 | [check_cpufreq]     | Displays the CPU frequency characteristics |
 | [check_cswch]       | Checks the total number of context switches across all CPUs |
-| [check_docker]      | Checks the number of running docker containers |
+| [check_docker]      | Returns some runtime metrics exposed by Docker |
 | [check_fc]          | Monitors the status of the fiber status ports |
 | [check_ifmountfs]   | Checks whether the given filesystems are mounted |
 | [check_intr]        | Monitors the total number of system interrupts |
@@ -31,6 +31,7 @@ These plugins have been reported to also work with
 | [check_nbprocs]     | Displays the number of running processes per user |
 | [check_network]     | Displays some network interfaces statistics |
 | [check_paging]      | Checks the memory and swap paging |
+| [check_podman]      | Returns some runtime metrics of Podman containers |
 | [check_readonlyfs]  | Checks for readonly filesystems |
 | [check_swap]        | Checks the swap usage |
 | [check_tcpcount]    | Checks the tcp network usage |
@@ -53,6 +54,7 @@ These plugins have been reported to also work with
 [check_nbprocs]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_nbprocs
 [check_network]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_network
 [check_paging]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_paging
+[check_podman]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_podman
 [check_readonlyfs]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_readonlyfs
 [check_swap]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_swap
 [check_tcpcount]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_tcpcount
