@@ -6,7 +6,7 @@
 
 ##### Usage note
 
-    This plugin rreturns some runtime metrics exposed by Docker
+    This plugin returns some runtime metrics exposed by Docker
     Copyright (C) 2018 Davide Madrisan <davide.madrisan@gmail.com>
     Usage:
       check_docker [--image IMAGE] [-w COUNTER] [-c COUNTER]
