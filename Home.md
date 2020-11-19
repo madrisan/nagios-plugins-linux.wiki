@@ -32,13 +32,13 @@ These plugins have been reported to also work with
 | [check_network]     | Displays some network interfaces statistics |
 | [check_paging]      | Checks the memory and swap paging |
 | [check_podman]      | Returns some runtime metrics of Podman containers |
+| [check_pressure]    | Checks Linux Pressure Stall Information (PSI) data |
 | [check_readonlyfs]  | Checks for readonly filesystems |
 | [check_swap]        | Checks the swap usage |
 | [check_tcpcount]    | Checks the tcp network usage |
 | [check_temperature] | Monitors the hardware's temperature |
 | [check_uptime]      | Checks how long the system has been running |
 | [check_users]       | Displays the number of users that are currently logged on |
-
 [check_clock]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_clock
 [check_cpu]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_cpu
 [check_cpufreq]: https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_cpufreq
