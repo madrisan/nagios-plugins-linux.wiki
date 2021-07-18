@@ -32,13 +32,13 @@
 
     $ ./check_temperature --list
     Thermal zones reported by the linux kernel (/sys/class/thermal):
-     - zone  0 [CPUZ], type "acpitz"
-     - zone  1 [GFXZ], type "acpitz"
-     - zone  2 [EXTZ], type "acpitz"
-     - zone  3 [LOCZ], type "acpitz"
-     - zone  4 [BATZ], type "acpitz"
-     - zone  5 [PCHZ], type "acpitz"
-     - zone  6 [Virtual device], type "pch_skylake"
+     - zone  0 [CPUZ], type "acpitz", critical trip point at 128°C
+     - zone  1 [GFXZ], type "acpitz", critical trip point at 128°C
+     - zone  2 [EXTZ], type "acpitz", critical trip point at 128°C
+     - zone  3 [LOCZ], type "acpitz", critical trip point at 128°C
+     - zone  4 [BATZ], type "acpitz", critical trip point at 128°C
+     - zone  5 [PCHZ], type "acpitz", critical trip point at 128°C
+     - zone  6 [Virtual device], type "pch_skylake", critical trip point at 115°C
      - zone  7 [Virtual device], type "iwlwifi_1"
      - zone  8 [Virtual device], type "x86_pkg_temp"
 
