@@ -7,6 +7,7 @@
 
     This plugin returns the number of files in one or more directories.
     Copyright (C) 2022 Davide Madrisan <davide.madrisan@gmail.com>
+
     Usage:
       check_filecount [-w COUNTER] [-c COUNTER DIR] [-f] [-l] [-r] [-u] DIR [DIR...]
 
