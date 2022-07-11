@@ -22,6 +22,7 @@ These plugins have been reported to also work with
 | [check_cswch](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_cswch) | Checks the total number of context switches across all CPUs |
 | [check_docker](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_docker) | Returns some runtime metrics exposed by Docker |
 | [check_fc](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_fc) | Monitors the status of the fiber status ports |
+| [check_filecount](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_filecount) | Returns the number of files found in one or more directories |
 | [check_ifmountfs](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_ifmountfs) | Checks whether the given filesystems are mounted |
 | [check_intr](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_intr) | Monitors the total number of system interrupts |
 | [check_iowait](https://github.com/madrisan/nagios-plugins-linux/wiki/Nagios-Plugin-check_iowait) | Monitors the I/O wait bottlenecks |
